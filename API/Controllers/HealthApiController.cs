@@ -6,15 +6,15 @@ using Microsoft.AspNetCore.Mvc;
 using REPOSITORY.Interfaces;
 
 
-namespace API
+namespace API.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
-    public class HealthController : ControllerBase
+    public class HealthApiController : ControllerBase
     {
-        private readonly IHealthRepository _healthRepository;
+        private readonly IHealthInterface _healthRepository;
 
-        public HealthController(IHealthRepository healthRepository)
+        public HealthApiController(IHealthInterface healthRepository)
         {
             _healthRepository = healthRepository;
         }

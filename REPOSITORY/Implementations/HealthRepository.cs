@@ -7,7 +7,7 @@ using Npgsql;
 
 namespace REPOSITORY.Implementations
 {
-    public class HealthRepository : IHealthRepository
+    public class HealthRepository : IHealthInterface
     {
         private readonly NpgsqlConnection _connection;
 

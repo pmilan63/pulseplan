@@ -10,7 +10,8 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddControllers();
 
-builder.Services.AddScoped<IHealthRepository, HealthRepository>();
+builder.Services.AddScoped<IHealthInterface, HealthRepository>();
+builder.Services.AddScoped<IAuthInterface,AuthRepository>();
 
 builder.Services.AddScoped<NpgsqlConnection>(provider =>
 {

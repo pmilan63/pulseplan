@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 
 namespace REPOSITORY.Interfaces
 {
-    public interface IHealthRepository
+    public interface IHealthInterface
     {
         public Task<bool> CheckDatabaseConnectionAsync();
     }
